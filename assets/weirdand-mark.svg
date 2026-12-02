@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+  <title id="title">WEIRDAND mark</title>
+  <desc id="desc">A minimal electric blue geometric W mark on a graphite field.</desc>
+  <rect width="96" height="96" rx="18" fill="#171A1F"/>
+  <path d="M20 27 31 69 44 43l4 10 5-10 12 26 11-42" fill="none" stroke="#F7F9FC" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M44 43 48 53 53 43" fill="none" stroke="#2E7DFF" stroke-width="6" stroke-linecap="square"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
+  <title id="title">WEIRDAND — Digital Engineering</title>
+  <desc id="desc">A premium graphite, white, and electric blue banner for WEIRDAND digital engineering.</desc>
+  <rect width="1600" height="420" fill="#171A1F"/>
+  <path d="M0 360H1600" stroke="#2E7DFF" stroke-opacity=".22"/>
+  <path d="M0 361H970" stroke="#2E7DFF" stroke-width="2"/>
+  <path d="M1090 0v420M1230 0v420M1370 0v420M1510 0v420" stroke="#F7F9FC" stroke-opacity=".06"/>
+  <path d="M1100 0v420" stroke="#2E7DFF" stroke-opacity=".24"/>
+  <g transform="translate(104 92)">
+    <rect width="74" height="74" rx="14" fill="#F7F9FC"/>
+    <path d="M17 20 26 54 37 33l4 9 4-9 10 21 9-34" fill="none" stroke="#171A1F" stroke-width="5" stroke-linecap="square"/>
+    <path d="M37 33 41 42 45 33" fill="none" stroke="#2E7DFF" stroke-width="5" stroke-linecap="square"/>
+  </g>
+  <text x="104" y="235" fill="#F7F9FC" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" letter-spacing="7">WEIRDAND</text>
+  <text x="108" y="282" fill="#AEB7C4" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600" letter-spacing="4">DIGITAL ENGINEERING</text>
+  <text x="108" y="334" fill="#F7F9FC" fill-opacity=".68" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="1.5">AI systems · architecture · automation · secure delivery</text>
+  <circle cx="1450" cy="210" r="116" fill="none" stroke="#2E7DFF" stroke-opacity=".52"/>
+  <circle cx="1450" cy="210" r="78" fill="none" stroke="#F7F9FC" stroke-opacity=".15"/>
+  <path d="M1390 160 1410 260 1436 205l14 34 19-40 23 61 24-100" fill="none" stroke="#F7F9FC" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M1436 205 1450 239 1469 199" fill="none" stroke="#2E7DFF" stroke-width="8" stroke-linecap="square"/>
+</svg>
